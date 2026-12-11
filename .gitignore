@@ -1,0 +1,6 @@
+*.old
+*.pdb
+*.tmp
+*.user
+.vs/
+
