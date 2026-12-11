@@ -2,6 +2,14 @@
 
 **PAPA ka Booster** is a standalone, lightweight 64-bit Windows optimization console, deep storage/browser/app cleaner, kernel latency tuner, and live FPS HUD built in pure C# & WPF DirectX `Viewport3D` with zero third-party runtime dependencies.
 
+## ⬇️ Download (Windows 10 / 11 x64)
+
+- **Portable Package (`.zip`):** [Download PAPA-ka-Booster-v3.2.0-win-x64.zip](https://github.com/SAADALAHSAN/PAPA-ka-Booster-PC-Cleaner/releases/latest/download/PAPA-ka-Booster-v3.2.0-win-x64.zip) *(recommended — includes `PAPA ka Booster.exe`, `icon.ico`, and `README.md`)*
+- **Standalone Executable (`.exe`):** [Download PAPA-ka-Booster-v3.2.0-x64.exe](https://github.com/SAADALAHSAN/PAPA-ka-Booster-PC-Cleaner/releases/latest/download/PAPA-ka-Booster-v3.2.0-x64.exe)
+- **All Releases & Checksums:** [GitHub Releases](https://github.com/SAADALAHSAN/PAPA-ka-Booster-PC-Cleaner/releases)
+
+> **Quick Start:** Download and extract the `.zip` (or run the `.exe` directly) → approve the UAC prompt (`KERNEL ADMIN`) → click **Boost System** (`Ctrl+Shift+B`), configure **Deep Clean** (Browser & Windows App Caches), or toggle **`[◈ HUD]`** for the live FPS overlay.
+
 ---
 
 ## ✨ Key Features
